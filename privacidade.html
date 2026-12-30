@@ -11,7 +11,7 @@
   <div class="topo"><div class="logo">D</div><strong>Demandas</strong></div>
   <div class="cartao">
     <h1>Política de privacidade</h1>
-    <p>Última atualização: 30 de dezembro de 2026.</p>
+    <p>Última atualização: 30 de dezembro de 2026 (inclui o envio de e-mails pelo Gmail).</p>
 
     <h2>Sobre o aplicativo</h2>
     <p>O Demandas é um aplicativo interno de gestão de demandas de equipe, de uso restrito aos
@@ -24,25 +24,31 @@
     de cada um. Senhas são guardadas pelo serviço de autenticação e nunca ficam visíveis.</p>
 
     <h2>Uso dos dados do Google</h2>
-    <p>O acesso ao Google é usado <strong>exclusivamente</strong> para salvar cópias de segurança
-    (backup) do próprio aplicativo no Google Drive da conta conectada pelo administrador.</p>
+    <p>O acesso ao Google é usado <strong>exclusivamente</strong> para duas funções do próprio aplicativo:</p>
+    <ul>
+      <li><strong>Backup:</strong> salvar cópias de segurança no Google Drive da conta conectada pelo administrador;</li>
+      <li><strong>E-mails do sistema:</strong> enviar, pelo Gmail conectado pelo administrador, os convites de
+      acesso e os códigos de recuperação de senha dos colaboradores.</li>
+    </ul>
     <ul>
       <li><strong>Permissões solicitadas:</strong> <code>drive.file</code> (acesso somente aos
-      arquivos e pastas criados pelo próprio aplicativo) e o endereço de e-mail da conta, exibido ao
-      administrador para indicar qual conta está conectada.</li>
+      arquivos e pastas criados pelo próprio aplicativo), <code>gmail.send</code> (somente enviar
+      e-mails) e o endereço de e-mail da conta, exibido ao administrador para indicar qual conta está conectada.</li>
       <li>O aplicativo <strong>não lê, não lista e não altera</strong> nenhum outro arquivo do Drive.</li>
+      <li>O aplicativo <strong>não lê, não lista e não apaga</strong> nenhum e-mail da conta Gmail: apenas
+      envia os e-mails do sistema descritos acima, para os colaboradores convidados.</li>
       <li>Os dados do Google não são vendidos, compartilhados com terceiros, usados para publicidade
       nem para treinar modelos de inteligência artificial.</li>
       <li>A autorização de acesso fica guardada de forma criptografada no servidor do aplicativo e
-      é usada apenas para enviar os backups e apagar backups antigos.</li>
+      é usada apenas para enviar os backups, apagar backups antigos e enviar os e-mails do sistema.</li>
     </ul>
     <p>O uso de informações recebidas das APIs do Google segue a
     <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do
     usuário dos serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
 
     <h2>Como revogar o acesso</h2>
-    <p>O administrador pode desconectar o Google Drive a qualquer momento na tela <strong>Backup</strong>
-    do aplicativo, o que revoga e apaga a autorização. Também é possível remover o acesso em
+    <p>O administrador pode desconectar o Google Drive (tela <strong>Backup</strong>) ou o Gmail (tela
+    <strong>Setores e usuários</strong>) a qualquer momento no aplicativo, o que revoga e apaga a autorização. Também é possível remover o acesso em
     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
     Os arquivos de backup já salvos continuam no Drive da conta e podem ser apagados pelo dono da conta.</p>
 
