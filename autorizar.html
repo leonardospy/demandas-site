@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://eifivxgtgprxmugogopy.supabase.co; form-action 'none'; base-uri 'none'">
+<title>Autorizar agente · Demandas</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <div class="topo"><div class="logo">D</div><strong>Demandas</strong></div>
+  <div class="cartao">
+    <h1>Autorizar agente de IA</h1>
+    <p id="texto">Carregando…</p>
+    <form id="form" hidden>
+      <label for="chave">Chave do agente</label>
+      <input id="chave" type="password" autocomplete="off" spellcheck="false" required placeholder="dmd_…">
+      <p class="dica">Crie a chave no aplicativo Demandas, em <strong>Agentes de IA</strong>. Não digite aqui a sua senha.</p>
+      <p>O agente vai ver e fazer só o que você pode, dentro do que escolheu ao criar a chave. Você pode revogar quando quiser, no aplicativo.</p>
+      <p id="erro" role="alert" class="falha" hidden></p>
+      <button id="botao">Autorizar</button>
+    </form>
+  </div>
+  <footer><a href="privacidade.html">Política de privacidade</a></footer>
+</main>
+<script src="autorizar.js"></script>
+</body>
+</html>
